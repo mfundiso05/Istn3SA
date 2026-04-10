@@ -1,0 +1,9 @@
+C:\Users\223117099\source\repos\ISTN3SAM1\ISTN3SAM1\bin\Debug\ISTN3SAM1.exe.config
+C:\Users\223117099\source\repos\ISTN3SAM1\ISTN3SAM1\bin\Debug\ISTN3SAM1.exe
+C:\Users\223117099\source\repos\ISTN3SAM1\ISTN3SAM1\bin\Debug\ISTN3SAM1.pdb
+C:\Users\223117099\source\repos\ISTN3SAM1\ISTN3SAM1\obj\Debug\ISTN3SAM1.csproj.AssemblyReference.cache
+C:\Users\223117099\source\repos\ISTN3SAM1\ISTN3SAM1\obj\Debug\ISTN3SAM1.Properties.Resources.resources
+C:\Users\223117099\source\repos\ISTN3SAM1\ISTN3SAM1\obj\Debug\ISTN3SAM1.csproj.GenerateResource.cache
+C:\Users\223117099\source\repos\ISTN3SAM1\ISTN3SAM1\obj\Debug\ISTN3SAM1.csproj.CoreCompileInputs.cache
+C:\Users\223117099\source\repos\ISTN3SAM1\ISTN3SAM1\obj\Debug\ISTN3SAM1.exe
+C:\Users\223117099\source\repos\ISTN3SAM1\ISTN3SAM1\obj\Debug\ISTN3SAM1.pdb
